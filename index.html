@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="Fanaj – Vêtements à Miarinarivo">
+<meta property="og:description" content="T-shirts, polos, sweats et casquettes personnalisables. Livraison partout à Madagascar.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fanaj">
+<meta name="description" content="Fanaj : t-shirts, polos, sweats et casquettes personnalisables, livrés partout à Madagascar. Boutique à Miarinarivo, Itasy.">
+<title>Fanaj – Vêtements à Miarinarivo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#FFFFFF;--card:#FFFFFF;--soft:#F8F4EA;--ink:#1A1710;--mute:#6B6558;--gold:#A67C00;--goldbg:#D4AF37;--ongold:#1A1710;--line:#ECE5D3;--h1:#FFF9E3;--h2:#F2DC85;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F0E0B;--card:#1A1814;--soft:#211E17;--ink:#F5EFE0;--mute:#A8A08C;--gold:#D4AF37;--goldbg:#D4AF37;--line:#2E2A1F;--h1:#1E1A10;--h2:#3A3016}}
+:root[data-theme="dark"]{--bg:#0F0E0B;--card:#1A1814;--soft:#211E17;--ink:#F5EFE0;--mute:#A8A08C;--gold:#D4AF37;--goldbg:#D4AF37;--line:#2E2A1F;--h1:#1E1A10;--h2:#3A3016}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+h1,h2,h3,.logo{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.15;margin:0}
+.top{background:var(--ink);color:var(--bg);text-align:center;font-size:13px;padding:6px 12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{max-width:1000px;margin:auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;color:var(--ink);text-decoration:none;letter-spacing:-.5px}
+.logo span{color:var(--goldbg)}
+nav{display:flex;gap:2px;align-items:center}
+nav a{padding:7px 12px;border-radius:99px;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+nav a.on{background:var(--goldbg);color:var(--ongold)}
+.hb{border:0;background:none;color:var(--ink);cursor:pointer;padding:6px 8px;display:flex;align-items:center;gap:4px;font:600 14px Inter,sans-serif}
+svg.h{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8}
+.on-f svg.h,.hbtn.on svg.h{fill:var(--goldbg);stroke:var(--goldbg)}
+main{max-width:1000px;margin:auto;padding:0 18px 40px}
+.view{display:none}.view.on{display:block}
+.hero{margin:18px 0 6px;padding:26px 20px;border-radius:22px;background:linear-gradient(135deg,var(--h1),var(--h2));position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;border:2px solid var(--gold);opacity:.5}
+.hero h1{font-size:clamp(26px,6.5vw,40px);font-weight:800;max-width:480px}
+.hero p{max-width:420px;margin:8px 0 0;color:var(--mute)}
+h2{font-size:24px;margin:22px 0 12px}
+.search{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--soft);border-radius:99px;padding:0 14px;margin:14px 0 10px}
+.search input{border:0;background:none;padding:11px 0;outline:none}
+.search svg{width:20px;height:20px;flex:none;color:var(--mute);fill:none;stroke:currentColor;stroke-width:2}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:6px;scrollbar-width:none}
+.chip{flex:none;border:0;cursor:pointer;padding:10px 18px;border-radius:99px;background:var(--soft);color:var(--ink);font:600 15px Inter,sans-serif}
+.chip.on{background:var(--goldbg);color:var(--ongold)}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}
+.filters select{flex:none;width:auto;border-radius:99px;padding:9px 12px;font-size:14px}
+.meta{display:flex;justify-content:space-between;align-items:center;color:var(--mute);font-size:14px;margin:6px 0 12px}
+.meta button{border:0;background:none;color:var(--gold);font:600 14px Inter,sans-serif;cursor:pointer;text-decoration:underline}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:620px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:var(--soft);position:relative}
+.ph>svg{width:62%}
+.ph img{width:100%;height:100%;object-fit:cover}
+.heart{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;border:0;background:var(--card);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.badge{position:absolute;top:10px;left:10px;background:var(--ink);color:var(--bg);font-size:11px;font-weight:600;padding:3px 9px;border-radius:99px}
+.info{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.info h3{font-size:15px}
+.sub{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute)}
+.dot{width:12px;height:12px;border-radius:50%;border:1px solid var(--line)}
+.price{font:700 17px Sora,sans-serif;color:var(--gold)}.old{font:400 13px Inter,sans-serif;color:var(--mute);text-decoration:line-through;margin-left:6px}.promo{position:absolute;left:10px;bottom:10px;background:var(--goldbg);color:var(--ongold);font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px}
+select,input,textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:400 15px Inter,sans-serif}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 15px Inter,sans-serif;padding:11px 18px;border-radius:99px;background:var(--goldbg);color:var(--ongold);text-decoration:none;text-align:center}
+.acts{margin-top:auto;display:grid;gap:6px}.acts .btn{padding:9px 10px;font-size:14px}.btn.alt{background:none;border:1.5px solid var(--gold);color:var(--gold)}
+.empty{grid-column:1/-1;text-align:center;color:var(--mute);padding:40px 0}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:12px}
+.box h3{font-size:17px;margin-bottom:8px}
+.box ul{margin:0;padding-left:20px;color:var(--mute)}
+form{display:grid;gap:12px;max-width:520px}
+label{font-weight:600;font-size:14px}
+.row{display:flex;flex-direction:column;gap:5px}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:22px 18px;border-top:1px solid var(--line)}
+.lnk{border:0;background:none;color:var(--gold);font:600 13px Inter,sans-serif;text-decoration:underline;cursor:pointer;padding:2px 0;text-align:left}.pf{display:grid;gap:6px}.pf label{margin-top:4px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:6px;border-bottom:1px solid var(--line);text-align:left}details.box summary{cursor:pointer}details.box p{margin:8px 0 0;color:var(--mute)}.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:6;width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+#cart{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center}
+#cart.open{display:flex}
+.sheet{background:var(--bg);color:var(--ink);width:100%;max-width:520px;max-height:85%;overflow:auto;border-radius:22px 22px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+.ci{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.ci .t{flex:1;font-size:14px;color:var(--mute)}.ci .t b{display:block;font-size:15px;color:var(--ink)}
+.q{display:flex;align-items:center;gap:8px}.q button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer;font-size:16px}
+.tot{display:flex;justify-content:space-between;font:700 18px Sora,sans-serif;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="top">Livraison partout à Madagascar · Paiement MVola, Orange Money, Airtel Money</div>
+<header><div class="bar">
+<a class="logo" href="#accueil">Fan<span>aj</span></a>
+<nav><a href="#accueil" data-v="accueil">Boutique</a><a href="#infos" data-v="infos">Infos</a><a href="#contact" data-v="contact">Contact</a>
+<button class="hb" id="fb" aria-label="Mes favoris"><svg class="h" viewBox="0 0 24 24"><path d="M12 21C5 16 2 12.500 2 9a5 5 0 0 1 10-1.500A5 5 0 0 1 22 9c0 3.500-3 7-10 12z"/></svg><span id="fc">0</span></button><button class="hb" id="cb" aria-label="Mon panier"><svg class="h" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="cc">0</span></button></nav>
+</div></header>
+<main>
+<section class="view" id="accueil">
+<div class="hero"><h1>T-shirts et polos pour tous</h1><p>Vêtements de qualité, créés et vendus depuis Miarinarivo, Itasy. Livraison partout à Madagascar.</p></div>
+<label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Rechercher un article" aria-label="Rechercher"></label>
+<div class="chips" id="chips"></div>
+<div class="filters">
+<select id="fs" aria-label="Taille"></select><select id="fc2" aria-label="Couleur"></select><select id="fn" aria-label="Note"><option value="0">Meilleure note</option><option value="4.5">4,5 et plus</option><option value="4.7">4,7 et plus</option></select><select id="ft" aria-label="Tri"><option value="">Trier par</option><option value="a">Prix croissant</option><option value="d">Prix décroissant</option><option value="n">Mieux notés</option></select>
+</div>
+<div class="meta"><span id="cnt"></span><button id="rst">Réinitialiser</button></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section class="view" id="infos">
+<h2>Informations utiles</h2>
+<div class="box"><h3>Qui sommes-nous ?</h3><p style="margin:0;color:var(--mute)">Fanaj est une boutique de vêtements (t-shirts, polos, sweats, casquettes) basée à Miarinarivo, dans la région Itasy. Nous livrons partout à Madagascar et personnalisons vos articles.</p></div>
+<div class="box"><h3>Comment commander</h3><ul><li>Choisissez l’article et la taille, puis touchez « Commander ».</li><li>Votre message part sur WhatsApp, nous confirmons la disponibilité.</li><li>Vous recevez votre commande après confirmation du paiement.</li></ul></div>
+<div class="box"><h3>Paiement</h3><ul><li>MVola, Orange Money, Airtel Money</li><li>Espèces à la remise en main propre à Miarinarivo</li></ul></div>
+<div class="box"><h3>Livraison</h3><ul><li>Livraison partout à Madagascar, dans toutes les villes et régions.</li><li>Miarinarivo et environs : remise en main propre ou livraison locale.</li><li>Autres villes : envoi par taxi-brousse ou transporteur, délai et frais confirmés sur WhatsApp.</li></ul></div>
+<div class="box"><h3>Tailles</h3><ul><li>Tour de poitrine indicatif, selon les articles :</li></ul><table><tr><th>Taille</th><th>Poitrine</th></tr><tr><td>S</td><td>88–94 cm</td></tr><tr><td>M</td><td>94–100 cm</td></tr><tr><td>L</td><td>100–108 cm</td></tr><tr><td>XL</td><td>108–116 cm</td></tr><tr><td>XXL</td><td>116–124 cm</td></tr></table><p style="color:var(--mute);font-size:14px;margin:8px 0 0">Un doute ? Écrivez-nous votre taille habituelle, nous vous conseillons.</p></div>
+<div class="box"><h3>Échange</h3><ul><li>Échange possible sous 3 jours si la taille ne convient pas (article non porté).</li></ul></div>
+<div class="box"><h3>Personnalisation</h3><ul><li>Texte, nom, numéro ou logo sur votre t-shirt, polo, sweat ou casquette.</li><li>Supplément de 5 000 Ar par article personnalisé.</li><li>Touchez « Personnaliser » sur l’article de votre choix.</li></ul></div>
+<details class="box"><summary><b>Combien de temps pour recevoir ma commande ?</b></summary><p>Le délai dépend de votre ville et d’une éventuelle personnalisation : nous le confirmons sur WhatsApp.</p></details>
+<details class="box"><summary><b>Puis-je payer à la livraison ?</b></summary><p>Le paiement se fait par MVola, Orange Money ou Airtel Money, ou en espèces à Miarinarivo.</p></details>
+<details class="box"><summary><b>Comment envoyer mon logo ?</b></summary><p>Après avoir envoyé votre commande sur WhatsApp, envoyez simplement l’image du logo dans la même conversation.</p></details>
+</section>
+
+<section class="view" id="contact">
+<h2>Contactez-nous</h2>
+<div class="box"><h3>Boutique</h3><ul><li>Miarinarivo, région Itasy, Madagascar</li><li>WhatsApp : <b id="tel"></b></li><li>Facebook : Fanaj</li></ul></div>
+<form id="cf"><div class="row"><label for="n">Votre nom</label><input id="n" required></div>
+<div class="row"><label for="m">Message</label><textarea id="m" rows="4" required></textarea></div>
+<button class="btn" type="submit">Envoyer sur WhatsApp</button></form>
+</section>
+</main>
+<a class="wa" id="wa" href="#" target="_blank" aria-label="Discuter sur WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" fill="#fff"><path d="M4 3h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H8l-4 4V4a1 1 0 0 1 1-1z"/></svg></a>
+<div id="cart"><div class="sheet" id="sheet"></div></div>
+<footer>© 2026 Fanaj · Miarinarivo, Itasy, Madagascar</footer>
+
+<script>
+var WA="261385799082";
+var TEL="+261 38 57 990 82";
+// img : mettez le lien d’une vraie photo pour remplacer l’illustration
+var P=[
+{n:"T-shirt classique",p:15000,o:20000,t:"tee",c:"#1A1710",col:"Noir",r:4.7,s:["S","M","L","XL"],img:"",nw:1},
+{n:"T-shirt oversize",p:20000,o:25000,t:"tee",c:"#F2EDE0",col:"Blanc",r:4.5,s:["M","L","XL","XXL"],img:""},
+{n:"T-shirt imprimé or",p:18000,o:24000,t:"tee",c:"#D4AF37",col:"Or",r:4.6,s:["S","M","L","XL"],img:"",nw:1},
+{n:"Polo homme",p:28000,o:35000,t:"polo",c:"#1F3A5F",col:"Bleu",r:4.8,s:["M","L","XL","XXL"],img:""},
+{n:"Polo femme",p:28000,o:35000,t:"polo",c:"#7A1F2B",col:"Bordeaux",r:4.6,s:["S","M","L"],img:""},
+{n:"Polo blanc",p:27000,o:34000,t:"polo",c:"#FFFFFF",col:"Blanc",r:4.4,s:["S","M","L","XL"],img:""},
+{n:"Sweat à capuche",p:45000,o:55000,t:"hood",c:"#1A1710",col:"Noir",r:4.9,s:["M","L","XL"],img:""},
+{n:"Casquette",p:12000,o:15000,t:"cap",c:"#D4AF37",col:"Or",r:4.3,s:["Unique"],img:""}];
+var CATS=[["all","Tous"],["tee","T-shirts"],["polo","Polos"],["hood","Sweats"],["cap","Casquettes"]];
+var st={q:"",cat:"all",size:"",col:"",note:0,sort:"",fav:false};
+var F=[];try{F=JSON.parse(localStorage.getItem("iw-fav")||"[]")}catch(e){}
+function saveF(){try{localStorage.setItem("iw-fav",JSON.stringify(F))}catch(e){}}
+function svg(t,c){var a=' fill="'+c+'" stroke="rgba(0,0,0,.25)" stroke-width="1.5"',b={
+tee:'<path d="M30 12L8 25l9 16 11-6v54h44V35l11 6 9-16-22-13q-20 12-40 0z"'+a+'/>',
+polo:'<path d="M30 12L8 25l9 16 11-6v54h44V35l11 6 9-16-22-13-20 14z"'+a+'/><path d="M50 26L38 12M50 26l12-14M50 26v20" stroke="rgba(0,0,0,.35)" stroke-width="2.5" fill="none"/>',
+hood:'<path d="M28 20L6 36l8 18 14-6v40h44V48l14 6 8-18-22-16q-4-8-22-8t-22 8z"'+a+'/><path d="M36 20q14 22 28 0" stroke="rgba(0,0,0,.35)" stroke-width="3" fill="none"/>',
+cap:'<path d="M18 62q0-34 32-34t32 34z"'+a+'/><path d="M14 62h72q8 0 8 6H10q0-6 4-6z"'+a+'/>'};
+return '<svg viewBox="0 0 100 100" aria-hidden="true">'+b[t]+'</svg>';}
+function fmt(x){return x.toString().replace(/\B(?=(\d{3})+(?!\d))/g," ")+" Ar";}
+var HEART='<svg class="h" viewBox="0 0 24 24"><path d="M12 21C5 16 2 12.500 2 9a5 5 0 0 1 10-1.500A5 5 0 0 1 22 9c0 3.500-3 7-10 12z"/></svg>';
+function opts(id,first,vals){document.getElementById(id).innerHTML='<option value="">'+first+'</option>'+vals.map(function(v){return '<option>'+v+'</option>'}).join("")}
+var sizes=[],cols=[];P.forEach(function(x){x.s.forEach(function(s){if(sizes.indexOf(s)<0)sizes.push(s)});if(cols.indexOf(x.col)<0)cols.push(x.col)});
+opts("fs","Taille",sizes);opts("fc2","Couleur",cols);
+function chips(){document.getElementById("chips").innerHTML=CATS.map(function(c){return '<button class="chip'+(st.cat==c[0]&&!st.fav?' on':'')+'" data-c="'+c[0]+'">'+c[1]+'</button>'}).join("")+'<button class="chip'+(st.fav?' on':'')+'" data-c="fav">♥ Favoris</button>'}
+function render(){
+var q=st.q.toLowerCase(),L=P.map(function(x,i){x.i=i;return x}).filter(function(x){
+return (!q||x.n.toLowerCase().indexOf(q)>=0||x.col.toLowerCase().indexOf(q)>=0)&&(st.cat=="all"||x.t==st.cat)&&(!st.size||x.s.indexOf(st.size)>=0)&&(!st.col||x.col==st.col)&&x.r>=st.note&&(!st.fav||F.indexOf(x.i)>=0)});
+if(st.sort=="a")L.sort(function(a,b){return a.p-b.p});if(st.sort=="d")L.sort(function(a,b){return b.p-a.p});if(st.sort=="n")L.sort(function(a,b){return b.r-a.r});
+document.getElementById("cnt").textContent=L.length+" article"+(L.length>1?"s":"");
+document.getElementById("fc").textContent=F.length;
+document.getElementById("grid").innerHTML=L.length?L.map(function(x){var i=x.i,f=F.indexOf(i)>=0,sel=x.sel||(x.s.indexOf("M")>=0?"M":x.s[0]);
+return '<article class="card"><div class="ph">'+(x.img?'<img src="'+x.img+'" alt="'+x.n+'">':svg(x.t,x.c))+(x.nw?'<span class="badge">Nouveau</span>':'')+(x.o?'<span class="promo">-'+Math.round((1-x.p/x.o)*100)+' %</span>':'')+
+'<button class="heart'+(f?' on-f':'')+'" onclick="tf('+i+')" aria-label="Ajouter aux favoris">'+HEART+'</button></div><div class="info"><h3>'+x.n+'</h3>'+
+'<div class="sub"><span class="dot" style="background:'+x.c+'"></span>'+x.col+' · ★ '+x.r.toString().replace(".",",")+'</div><div><span class="price">'+fmt(x.p)+'</span>'+(x.o?'<span class="old">'+fmt(x.o)+'</span>':'')+'</div>'+
+'<select aria-label="Taille" onchange="P['+i+'].sel=this.value">'+x.s.map(function(s){return '<option'+(s==sel?' selected':'')+'>'+s+'</option>'}).join("")+'</select>'+
+'<div class="acts"><button class="lnk" onclick="perso('+i+')">✎ Personnaliser</button><button class="btn alt" onclick="addC('+i+')">Ajouter au panier</button><button class="btn" onclick="cmd('+i+')">Commander</button></div></div></article>'}).join(""):'<div class="empty">Aucun article ne correspond à votre recherche.</div>';}
+var C=[];try{C=JSON.parse(localStorage.getItem("iw-cart")||"[]").filter(function(c){return P[c.i]})}catch(e){}
+function saveC(){try{localStorage.setItem("iw-cart",JSON.stringify(C))}catch(e){}}
+function addC(i){var x=P[i],s=x.sel||(x.s.indexOf("M")>=0?"M":x.s[0]),l=C.filter(function(c){return c.i==i&&c.s==s&&!c.z})[0];if(l)l.q++;else C.push({i:i,s:s,q:1});saveC();drawC();openC()}
+function qC(k,d){C[k].q+=d;if(C[k].q<1)C.splice(k,1);saveC();drawC()}
+function total(){return C.reduce(function(a,c){return a+up(c)*c.q},0)}
+function drawC(){document.getElementById("cc").textContent=C.reduce(function(a,c){return a+c.q},0);
+var h='<h2 style="margin-top:0">Mon panier</h2>';
+if(!C.length)h+='<p style="color:var(--mute)">Votre panier est vide.</p>';
+else h+=C.map(function(c,k){var x=P[c.i];return '<div class="ci"><div class="t"><b>'+x.n+'</b>'+x.col+' · taille '+c.s+' · '+fmt(up(c))+(c.z?'<br>✎ '+esc(c.z):'')+'</div><div class="q"><button onclick="qC('+k+',-1)" aria-label="Moins">−</button>'+c.q+'<button onclick="qC('+k+',1)" aria-label="Plus">+</button></div></div>'}).join("")+'<div class="tot"><span>Total</span><span>'+fmt(total())+'</span></div><button class="btn" style="width:100%" onclick="sendC()">Commander sur WhatsApp</button>';
+h+='<button class="btn alt" style="width:100%;margin-top:8px" onclick="closeC()">'+(C.length?'Continuer mes achats':'Fermer')+'</button>';
+document.getElementById("sheet").innerHTML=h}
+function openC(){document.getElementById("cart").classList.add("open")}
+function closeC(){document.getElementById("cart").classList.remove("open")}
+function sendC(){var m="Bonjour, je souhaite commander :\n"+C.map(function(c){var x=P[c.i];return "- "+c.q+" × "+x.n+" ("+x.col+", taille "+c.s+(c.z?", personnalisé : "+c.z:"")+") : "+fmt(up(c)*c.q)}).join("\n")+"\nTotal : "+fmt(total());
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank");}
+var PZ=5000;
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function up(c){return P[c.i].p+(c.z?PZ:0)}
+function perso(i){var x=P[i],o=function(a){return a.map(function(v){return '<option>'+v+'</option>'}).join("")};
+document.getElementById("sheet").innerHTML='<h2 style="margin-top:0">Personnaliser</h2><p style="color:var(--mute);margin:0 0 10px">'+x.n+' · supplément '+fmt(PZ)+' par article</p><div class="pf"><label>Type</label><select id="pk">'+o(["Texte ou nom","Logo (à envoyer sur WhatsApp)","Texte et logo"])+'</select><label>Texte à imprimer</label><input id="pt" maxlength="40" placeholder="Ex. nom, numéro, slogan"><label>Emplacement</label><select id="pe">'+o(x.t=="cap"?["Devant","Côté"]:["Poitrine","Dos","Manche","Poitrine et dos"])+'</select><label>Couleur du texte</label><select id="pc">'+o(["Or","Noir","Blanc","Argent"])+'</select><label>Taille</label><select id="ps">'+o(x.s)+'</select></div><p style="color:var(--mute);font-size:13px">Pour un logo, envoyez-le sur WhatsApp après la commande.</p><button class="btn" style="width:100%" onclick="addP('+i+')">Ajouter au panier</button><button class="btn alt" style="width:100%;margin-top:8px" onclick="closeC()">Annuler</button>';openC()}
+function addP(i){var g=function(d){return document.getElementById(d).value},t=g("pt").trim();
+C.push({i:i,s:g("ps"),q:1,z:g("pk")+(t?" « "+t+" »":"")+" · "+g("pe")+" · texte "+g("pc").toLowerCase()});saveC();drawC();openC()}
+function tf(i){var k=F.indexOf(i);if(k<0)F.push(i);else F.splice(k,1);saveF();render()}
+function cmd(i){var x=P[i],s=x.sel||(x.s.indexOf("M")>=0?"M":x.s[0]);
+var m="Bonjour, je souhaite commander : "+x.n+" ("+x.col+", taille "+s+") à "+fmt(x.p)+".";
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank");}
+document.getElementById("chips").onclick=function(e){var c=e.target.getAttribute("data-c");if(!c)return;if(c=="fav"){st.fav=!st.fav}else{st.fav=false;st.cat=c}chips();render()};
+document.getElementById("q").oninput=function(){st.q=this.value;render()};
+document.getElementById("fs").onchange=function(){st.size=this.value;render()};
+document.getElementById("fc2").onchange=function(){st.col=this.value;render()};
+document.getElementById("fn").onchange=function(){st.note=parseFloat(this.value);render()};
+document.getElementById("ft").onchange=function(){st.sort=this.value;render()};
+document.getElementById("rst").onclick=function(){st={q:"",cat:"all",size:"",col:"",note:0,sort:"",fav:false};["q","fs","fc2","fn","ft"].forEach(function(id){document.getElementById(id).value=id=="fn"?"0":""});chips();render()};
+document.getElementById("fb").onclick=function(){location.hash="#accueil";st.fav=true;chips();render()};
+document.getElementById("tel").textContent=TEL;
+document.getElementById("cf").onsubmit=function(e){e.preventDefault();
+var m="Bonjour, je suis "+document.getElementById("n").value+". "+document.getElementById("m").value;
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank");};
+function route(){var h=(location.hash||"#accueil").slice(1);if(["accueil","infos","contact"].indexOf(h)<0)h="accueil";
+document.querySelectorAll(".view").forEach(function(v){v.classList.toggle("on",v.id==h)});
+document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.dataset.v==h)});window.scrollTo(0,0);}
+document.getElementById("wa").href="https://wa.me/"+WA;document.getElementById("cb").onclick=function(){drawC();openC()};document.getElementById("cart").onclick=function(e){if(e.target.id=="cart")closeC()};
+window.addEventListener("hashchange",route);route();chips();render();drawC();
+</script>
+</body>
+</html>
